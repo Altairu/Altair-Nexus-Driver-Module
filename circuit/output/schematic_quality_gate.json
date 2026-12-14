@@ -1,0 +1,1242 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-14T23:00:19",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/96fcad05-d907-4d1f-a1d0-56072bebba26",
+            "violations": [
+                {
+                    "description": "シンボル U2 にはユニット [ C, D, E, . ] に配置されていない入力電源ピンがあります",
+                    "items": [
+                        {
+                            "description": "シンボル U2 [NUCLEOH723ZG]",
+                            "pos": {
+                                "x": 1.8796,
+                                "y": 0.2794
+                            },
+                            "uuid": "c376d284-d927-42d4-a235-0ecceb84d5fc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "missing_power_pin"
+                },
+                {
+                    "description": "GND と GND_CN12 は、ともに同じ配線に接続されています; GND をネットリスト用ラベルとして選択しました",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR05 ピン 1 [Power input, Line]",
+                            "pos": {
+                                "x": 2.4384,
+                                "y": 0.2794
+                            },
+                            "uuid": "6b4eee80-3643-4691-b774-6972b4ec0b69"
+                        },
+                        {
+                            "description": "Symbol U2 非表示ピン CN12_20 [GND_CN12, Power input, Line]",
+                            "pos": {
+                                "x": 1.4986,
+                                "y": 1.2954
+                            },
+                            "uuid": "4a022320-db6c-4fe7-9c94-b21d79d4f275"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                },
+                {
+                    "description": "シンボル U2 にはユニット [ C, D, E, . ] に配置されていない双方向ピンがあります",
+                    "items": [
+                        {
+                            "description": "シンボル U2 [NUCLEOH723ZG]",
+                            "pos": {
+                                "x": 1.8796,
+                                "y": 0.2794
+                            },
+                            "uuid": "c376d284-d927-42d4-a235-0ecceb84d5fc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_bidi_pin"
+                },
+                {
+                    "description": "シンボル U2 にはユニット [ C, D, F ] に配置されていない入力ピンがあります",
+                    "items": [
+                        {
+                            "description": "シンボル U2 [NUCLEOH723ZG]",
+                            "pos": {
+                                "x": 1.8796,
+                                "y": 0.2794
+                            },
+                            "uuid": "c376d284-d927-42d4-a235-0ecceb84d5fc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_input_pin"
+                },
+                {
+                    "description": "シンボル U2 のユニット [ C, D, E, . ] は配置されていません",
+                    "items": [
+                        {
+                            "description": "シンボル U2 [NUCLEOH723ZG]",
+                            "pos": {
+                                "x": 1.8796,
+                                "y": 0.2794
+                            },
+                            "uuid": "c376d284-d927-42d4-a235-0ecceb84d5fc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_unit"
+                },
+                {
+                    "comment": "",
+                    "description": "Label connected to only one pin",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "ラベル 'ETH_REF_CLK'",
+                            "pos": {
+                                "x": 0.3556,
+                                "y": 0.5334
+                            },
+                            "uuid": "5b8f92fe-6a5b-41b0-a3b5-9a91b14f7c0e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "comment": "",
+                    "description": "Label connected to only one pin",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "ラベル 'SWDIO'",
+                            "pos": {
+                                "x": 0.3556,
+                                "y": 0.5842
+                            },
+                            "uuid": "5009d254-bd9a-4733-acc3-c70fb68bc242"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "comment": "",
+                    "description": "Label connected to only one pin",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "ラベル 'SWCLK'",
+                            "pos": {
+                                "x": 0.3556,
+                                "y": 0.6096
+                            },
+                            "uuid": "b96ac725-3729-498e-98b0-ea09e0b5a188"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "comment": "",
+                    "description": "Label connected to only one pin",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "ラベル 'LD1'",
+                            "pos": {
+                                "x": 0.3556,
+                                "y": 0.6858
+                            },
+                            "uuid": "3792fc4a-c6ad-4458-9824-bd8700860c4c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "comment": "",
+                    "description": "Label connected to only one pin",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "ラベル 'ETH_MDC'",
+                            "pos": {
+                                "x": 0.3556,
+                                "y": 0.7874
+                            },
+                            "uuid": "0a4d1f99-770e-45b5-b1a9-9e461a41707d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "comment": "",
+                    "description": "Label connected to only one pin",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "ラベル 'BUTTON'",
+                            "pos": {
+                                "x": 0.3556,
+                                "y": 0.9398
+                            },
+                            "uuid": "214eff3f-df03-4c7e-9489-2be1d3508c3b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "comment": "",
+                    "description": "Label connected to only one pin",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "ラベル 'OSC32_IN'",
+                            "pos": {
+                                "x": 0.3556,
+                                "y": 0.9652
+                            },
+                            "uuid": "b88f9ba8-6243-4401-80ab-4afde8b082a7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "comment": "",
+                    "description": "Label connected to only one pin",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "ラベル 'OSC32_OUT'",
+                            "pos": {
+                                "x": 0.3556,
+                                "y": 0.9906
+                            },
+                            "uuid": "eecb2482-3ddf-4713-b867-1b1e9939ecfb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "comment": "",
+                    "description": "Library symbol issue",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U2 [NUCLEOH723ZG]",
+                            "pos": {
+                                "x": 0.5715,
+                                "y": 0.7874
+                            },
+                            "uuid": "c48d09dd-2add-4a4c-8969-1c692c26ecb4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol has bidirectional pins that are not placed",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U2 [NUCLEOH723ZG]",
+                            "pos": {
+                                "x": 0.5715,
+                                "y": 0.7874
+                            },
+                            "uuid": "c48d09dd-2add-4a4c-8969-1c692c26ecb4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_bidi_pin"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol has input pins that are not placed",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U2 [NUCLEOH723ZG]",
+                            "pos": {
+                                "x": 0.5715,
+                                "y": 0.7874
+                            },
+                            "uuid": "c48d09dd-2add-4a4c-8969-1c692c26ecb4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_input_pin"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol has power input pins that are not placed",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U2 [NUCLEOH723ZG]",
+                            "pos": {
+                                "x": 0.5715,
+                                "y": 0.7874
+                            },
+                            "uuid": "c48d09dd-2add-4a4c-8969-1c692c26ecb4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "missing_power_pin"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol has units that are not placed",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U2 [NUCLEOH723ZG]",
+                            "pos": {
+                                "x": 0.5715,
+                                "y": 0.7874
+                            },
+                            "uuid": "c48d09dd-2add-4a4c-8969-1c692c26ecb4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_unit"
+                },
+                {
+                    "comment": "",
+                    "description": "More than one name given to this bus or net",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol #PWR072 ピン 1 [Power input, Line]",
+                            "pos": {
+                                "x": 1.1557,
+                                "y": 1.9177
+                            },
+                            "uuid": "7d8e334a-d767-4f89-b879-503dbc0a2a83"
+                        },
+                        {
+                            "description": "Symbol U2 非表示ピン CN11_22 [GND_CN11, Power input, Line]",
+                            "pos": {
+                                "x": 0.7493,
+                                "y": 1.2954
+                            },
+                            "uuid": "64653666-e78c-4019-b845-aff8f530f77b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                },
+                {
+                    "comment": "",
+                    "description": "Label connected to only one pin",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "ラベル 'LD2'",
+                            "pos": {
+                                "x": 0.7874,
+                                "y": 0.508
+                            },
+                            "uuid": "ef04224f-af8c-4de5-bf05-9c78a896000d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "comment": "",
+                    "description": "Label connected to only one pin",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "ラベル 'ETH_TX_EN'",
+                            "pos": {
+                                "x": 0.7874,
+                                "y": 1.0414
+                            },
+                            "uuid": "9cf8ffea-6fe7-4c4a-8796-285fef459b16"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "comment": "",
+                    "description": "Label connected to only one pin",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "ラベル 'ETH_TXD0'",
+                            "pos": {
+                                "x": 0.7874,
+                                "y": 1.0922
+                            },
+                            "uuid": "bad737c3-c081-42de-be57-186400a5809a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "comment": "",
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol #PWR03 ピン 1 [Power input, Line]",
+                            "pos": {
+                                "x": 0.8382,
+                                "y": 0.2794
+                            },
+                            "uuid": "3939855f-264c-4c53-93a8-0122794b197d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "comment": "",
+                    "description": "Label connected to only one pin",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "ラベル 'ETH_MDIO'",
+                            "pos": {
+                                "x": 1.1049,
+                                "y": 0.3556
+                            },
+                            "uuid": "ca820388-8f0a-495a-a229-ea8b607032f2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "comment": "",
+                    "description": "Label connected to only one pin",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "ラベル 'ETH_CRS_DV'",
+                            "pos": {
+                                "x": 1.1049,
+                                "y": 0.4572
+                            },
+                            "uuid": "c74e99fa-f55e-4526-ac57-1db7b63a46ec"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "comment": "",
+                    "description": "Label connected to only one pin",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "ラベル 'ETH_TXD1'",
+                            "pos": {
+                                "x": 1.1049,
+                                "y": 0.9144
+                            },
+                            "uuid": "6619133b-344e-40f5-a3ae-edf42cb53ef1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "comment": "",
+                    "description": "Label connected to only one pin",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "ラベル 'ETH_RXD0'",
+                            "pos": {
+                                "x": 1.1049,
+                                "y": 1.016
+                            },
+                            "uuid": "7265b06e-ae6c-4595-b701-56b63705d2b0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "comment": "",
+                    "description": "Label connected to only one pin",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "ラベル 'ETH_RXD1'",
+                            "pos": {
+                                "x": 1.1049,
+                                "y": 1.0414
+                            },
+                            "uuid": "f53f755b-f348-45b2-8c77-8f7334ded682"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "comment": "",
+                    "description": "Library symbol issue",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U2 [NUCLEOH723ZG]",
+                            "pos": {
+                                "x": 1.3208,
+                                "y": 0.7874
+                            },
+                            "uuid": "5fe8f839-4732-4931-a9ef-1bafcf9ec5d7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol has power input pins that are not placed",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U2 [NUCLEOH723ZG]",
+                            "pos": {
+                                "x": 1.3208,
+                                "y": 0.7874
+                            },
+                            "uuid": "5fe8f839-4732-4931-a9ef-1bafcf9ec5d7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "missing_power_pin"
+                },
+                {
+                    "comment": "",
+                    "description": "More than one name given to this bus or net",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol #PWR029 ピン 1 [Power input, Line]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 0.6858
+                            },
+                            "uuid": "03823c22-a570-428c-b1f3-da938789c5a3"
+                        },
+                        {
+                            "description": "Symbol U2 非表示ピン CN12_20 [GND_CN12, Power input, Line]",
+                            "pos": {
+                                "x": 1.4986,
+                                "y": 1.2954
+                            },
+                            "uuid": "4a022320-db6c-4fe7-9c94-b21d79d4f275"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                },
+                {
+                    "comment": "",
+                    "description": "Library symbol issue",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル IC1 [TLP2105_F_]",
+                            "pos": {
+                                "x": 1.8415,
+                                "y": 2.2225
+                            },
+                            "uuid": "0870f2cb-73f0-4453-9592-92aae7102848"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "comment": "",
+                    "description": "Library symbol issue",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル IC2 [TLP2105_F_]",
+                            "pos": {
+                                "x": 1.8415,
+                                "y": 2.413
+                            },
+                            "uuid": "b469af17-4e9f-4052-82a9-b8fc42deef67"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "comment": "",
+                    "description": "Library symbol issue",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル IC3 [TLP2105_F_]",
+                            "pos": {
+                                "x": 1.8415,
+                                "y": 2.6035
+                            },
+                            "uuid": "27c56cc7-c27f-4a1a-8d32-ff556761ea6e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "comment": "",
+                    "description": "Library symbol issue",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U2 [NUCLEOH723ZG]",
+                            "pos": {
+                                "x": 1.8796,
+                                "y": 0.2794
+                            },
+                            "uuid": "c376d284-d927-42d4-a235-0ecceb84d5fc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "comment": "",
+                    "description": "Library symbol issue",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U2 [NUCLEOH723ZG]",
+                            "pos": {
+                                "x": 1.8796,
+                                "y": 0.4318
+                            },
+                            "uuid": "7487f419-390f-45cb-af52-0f70fee1a38d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol has bidirectional pins that are not placed",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U2 [NUCLEOH723ZG]",
+                            "pos": {
+                                "x": 1.8796,
+                                "y": 0.4318
+                            },
+                            "uuid": "7487f419-390f-45cb-af52-0f70fee1a38d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_bidi_pin"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol has input pins that are not placed",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U2 [NUCLEOH723ZG]",
+                            "pos": {
+                                "x": 1.8796,
+                                "y": 0.4318
+                            },
+                            "uuid": "7487f419-390f-45cb-af52-0f70fee1a38d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_input_pin"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol has power input pins that are not placed",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U2 [NUCLEOH723ZG]",
+                            "pos": {
+                                "x": 1.8796,
+                                "y": 0.4318
+                            },
+                            "uuid": "7487f419-390f-45cb-af52-0f70fee1a38d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "missing_power_pin"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol has units that are not placed",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U2 [NUCLEOH723ZG]",
+                            "pos": {
+                                "x": 1.8796,
+                                "y": 0.4318
+                            },
+                            "uuid": "7487f419-390f-45cb-af52-0f70fee1a38d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "missing_unit"
+                },
+                {
+                    "comment": "",
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol #PWR04 ピン 1 [Power input, Line]",
+                            "pos": {
+                                "x": 2.0066,
+                                "y": 0.2794
+                            },
+                            "uuid": "c214de76-6dbe-45b8-bf8f-43a9b16101ca"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "comment": "",
+                    "description": "Library symbol issue",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U7 [TJA1051]",
+                            "pos": {
+                                "x": 2.032,
+                                "y": 1.4859
+                            },
+                            "uuid": "3c24dd4d-3e3b-404c-b57f-eb96e04b8a4f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "comment": "",
+                    "description": "Library symbol issue",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U8 [TJA1051]",
+                            "pos": {
+                                "x": 2.032,
+                                "y": 1.8796
+                            },
+                            "uuid": "9b94f894-4378-4097-aeec-1625804f9ebf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "comment": "",
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol #PWR02 ピン 1 [Power input, Line]",
+                            "pos": {
+                                "x": 2.5781,
+                                "y": 0.254
+                            },
+                            "uuid": "edd1c7fb-79d4-4a1f-8b02-6f9228e4712d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "comment": "",
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol #PWR016 ピン 1 [Power input, Line]",
+                            "pos": {
+                                "x": 2.5781,
+                                "y": 0.4191
+                            },
+                            "uuid": "66739954-1a61-4022-a7a3-b8e3e1c1f692"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U3 [TLP291-4]",
+                            "pos": {
+                                "x": 2.6289,
+                                "y": 1.905
+                            },
+                            "uuid": "b37b850e-68b5-4784-aedc-c5b9a81cc4e1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U3 [TLP291-4]",
+                            "pos": {
+                                "x": 2.6289,
+                                "y": 2.0701
+                            },
+                            "uuid": "f3cf9dc8-a825-4cfc-a613-7ededf5e0ec0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol #PWR019 ピン 1 [Power input, Line]",
+                            "pos": {
+                                "x": 2.8067,
+                                "y": 0.4445
+                            },
+                            "uuid": "0da624a6-607e-4dff-957a-526cbe47f215"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U1 [TLP291-4]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 0.254
+                            },
+                            "uuid": "da9922da-5889-465d-9608-bdcb6c2eb4cd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U1 [TLP291-4]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 0.4826
+                            },
+                            "uuid": "39c9f499-9941-4453-b7de-2658a052ac06"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U1 [TLP291-4]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 0.7112
+                            },
+                            "uuid": "384c1267-799b-419d-87b4-4c68097fbc3d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U1 [TLP291-4]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 0.9398
+                            },
+                            "uuid": "034edf2c-9458-4798-b2fe-d81036209c50"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U4 [TLP291-4]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 1.1811
+                            },
+                            "uuid": "b03d00ae-9b2d-4c0e-8fce-c53be0eff012"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U4 [TLP291-4]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 1.4097
+                            },
+                            "uuid": "b814696e-b0e5-4bdf-99e3-36c425d76619"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U4 [TLP291-4]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 1.6383
+                            },
+                            "uuid": "55393814-1d6c-4876-be13-ec0762228aaa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U4 [TLP291-4]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 1.8669
+                            },
+                            "uuid": "231dd625-8f98-436e-abbd-c02e46b4e66b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U3 [TLP291-4]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 2.1209
+                            },
+                            "uuid": "074b6ea1-ae3c-47ce-a1b6-a52e92b296f8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル U3 [TLP291-4]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 2.3495
+                            },
+                            "uuid": "ac770f50-de92-4a67-be7b-beaf04f590a9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol #PWR01 ピン 1 [Power input, Line]",
+                            "pos": {
+                                "x": 3.3274,
+                                "y": 0.1778
+                            },
+                            "uuid": "8066e282-fc1b-4fe1-8e3c-693d75aaa6d0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル Q1 [AO3400A]",
+                            "pos": {
+                                "x": 3.6195,
+                                "y": 0.2794
+                            },
+                            "uuid": "5fa2c22f-c8df-4bce-9cff-0558ed73bffc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル Q2 [AO3400A]",
+                            "pos": {
+                                "x": 3.6195,
+                                "y": 0.508
+                            },
+                            "uuid": "cd51cadd-08ed-40f1-8a6c-653233dc5a75"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル Q3 [AO3400A]",
+                            "pos": {
+                                "x": 3.6195,
+                                "y": 0.7366
+                            },
+                            "uuid": "bab3b3e9-66b0-4480-840f-38931eac3ebd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル Q4 [AO3400A]",
+                            "pos": {
+                                "x": 3.6195,
+                                "y": 0.9652
+                            },
+                            "uuid": "87698dd2-8781-4a0a-a3be-cc20f7b75f8b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル Q5 [AO3400A]",
+                            "pos": {
+                                "x": 3.6195,
+                                "y": 1.2065
+                            },
+                            "uuid": "510cd04e-0f24-443d-9384-9c8ec1400ff7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル Q6 [AO3400A]",
+                            "pos": {
+                                "x": 3.6195,
+                                "y": 1.4351
+                            },
+                            "uuid": "83131ff8-a9b0-455d-bf8c-b01df9c8ebb6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル Q7 [AO3400A]",
+                            "pos": {
+                                "x": 3.6195,
+                                "y": 1.6637
+                            },
+                            "uuid": "0c8b7505-85ea-4c77-94a2-0179cdc14e04"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル Q8 [AO3400A]",
+                            "pos": {
+                                "x": 3.6195,
+                                "y": 1.8923
+                            },
+                            "uuid": "1d447ab2-4f81-45bc-aff6-1aaac6908430"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル Q9 [AO3400A]",
+                            "pos": {
+                                "x": 3.6195,
+                                "y": 2.1463
+                            },
+                            "uuid": "ce98e9c1-21a3-48f7-be61-622864d81c27"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Symbol doesn't match copy in library",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "シンボル Q10 [AO3400A]",
+                            "pos": {
+                                "x": 3.6195,
+                                "y": 2.3749
+                            },
+                            "uuid": "2ad92758-24f0-4638-922b-de78fa4283bb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "comment": "",
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Symbol #PWR09 ピン 1 [Power input, Line]",
+                            "pos": {
+                                "x": 3.6449,
+                                "y": 0.3302
+                            },
+                            "uuid": "a8bbad8a-2e4f-4993-9b51-f91e5561023a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        }
+    ],
+    "source": "Altair Nexus Driver Module.kicad_sch"
+}

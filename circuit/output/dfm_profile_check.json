@@ -1,0 +1,1872 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-14T23:09:05",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [],
+    "source": "Altair Nexus Driver Module.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.4350 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 142.5
+                    },
+                    "uuid": "e3c22d7f-9975-4c9f-a57f-1f77613bdc36"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 62.3,
+                        "y": 125.5
+                    },
+                    "uuid": "2b87a901-f48d-4eea-bdfc-247f38eaa238"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 58.2,
+                        "y": 129.5
+                    },
+                    "uuid": "dd671089-391a-4576-850c-bbd4a4a8da7c"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 60.4,
+                        "y": 123.5
+                    },
+                    "uuid": "3170c381-d49e-412b-b8e4-4af16f21bbcc"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0167 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 74.9,
+                        "y": 134.4
+                    },
+                    "uuid": "e8e333da-95af-4411-b875-957432a37d31"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.4628 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 137.5
+                    },
+                    "uuid": "e930e85b-0f1e-4fd4-9c61-ed265935e1b3"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                },
+                {
+                    "description": "ビア [/M2_PWM2] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 76.2,
+                        "y": 135.44
+                    },
+                    "uuid": "f84b996b-c1ff-46ab-ac9e-e27123ef2460"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.3943 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 135.0
+                    },
+                    "uuid": "31f1e955-6d52-447a-9e41-7db7e78cdf31"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.3943 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 125.0
+                    },
+                    "uuid": "435ba40f-0e76-4363-9a12-2eea302f1f1e"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 67.5,
+                        "y": 127.5
+                    },
+                    "uuid": "e7fa0df4-c851-419b-81ca-57fc4fe18a6b"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.3943 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                },
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 127.5
+                    },
+                    "uuid": "f1c2db6a-f8f0-40fe-80dc-902c59b83935"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [/M3_PWM1] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 63.575,
+                        "y": 127.275
+                    },
+                    "uuid": "1ce51e1e-d413-4933-baaa-872be2bfebbc"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.4350 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                },
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 122.5
+                    },
+                    "uuid": "ed5de563-db71-4860-be31-7bd17ad7f330"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                },
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 125.0
+                    },
+                    "uuid": "f2b4d44f-d301-481b-8881-c052752af141"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                },
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 125.0
+                    },
+                    "uuid": "fe1d57d1-f28e-41ad-81c5-9b185b550298"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 137.5
+                    },
+                    "uuid": "32670e32-370c-4480-9d4b-06d542dd5a93"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 72.5,
+                        "y": 140.0
+                    },
+                    "uuid": "3a5e2d41-7040-4c12-8977-218f6901ed0a"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0277 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 67.5,
+                        "y": 137.5
+                    },
+                    "uuid": "e9a62390-5f3b-4d79-9908-3f42300b11ae"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.4744 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                },
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 142.5
+                    },
+                    "uuid": "fe032ace-7592-4528-995c-bba56e7dfe02"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0389 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 67.5,
+                        "y": 132.5
+                    },
+                    "uuid": "d9f2662f-56de-45e0-8e22-4ec0a27b5cb3"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [/M3_PWM1] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 62.4,
+                        "y": 128.45
+                    },
+                    "uuid": "de32df0c-79ae-48b3-9a2c-053470160d6b"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.4350 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 142.5
+                    },
+                    "uuid": "0024463f-804c-4136-a5fe-0eb8a4ba6af0"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.4350 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 72.5,
+                        "y": 142.5
+                    },
+                    "uuid": "0e87e4d7-576e-4c9a-9a54-8f6c5b2c76ea"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.3998 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 140.0
+                    },
+                    "uuid": "2eb0977e-2ebd-43c8-acfa-2784f0c5a770"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 67.5,
+                        "y": 140.0
+                    },
+                    "uuid": "3472fb33-e6a2-48da-b3b4-2590b2c19120"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 137.5
+                    },
+                    "uuid": "6d4efb78-0ad5-49a0-a213-9e588a9ddaab"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 132.5
+                    },
+                    "uuid": "78ca12ba-4447-49ea-8bb5-1cb9f0774166"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 72.5,
+                        "y": 132.5
+                    },
+                    "uuid": "9524d4f9-7ea0-4f9b-ba2a-ba9a1627fb94"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 140.0
+                    },
+                    "uuid": "ac0c2980-9f3f-48c5-95b7-ce290f7c6265"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.1723 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 72.5,
+                        "y": 137.5
+                    },
+                    "uuid": "afefe23c-44c0-4da6-b697-bcfa7acacae9"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.4757 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 57.5,
+                        "y": 137.5
+                    },
+                    "uuid": "4e0a1d5c-b88f-454b-bbd6-4fcf6d863262"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.4757 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 57.5,
+                        "y": 132.5
+                    },
+                    "uuid": "5accb65a-eb7d-49b5-b67b-706f98274481"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.4757 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 57.5,
+                        "y": 140.0
+                    },
+                    "uuid": "95142aa6-06c7-4dd1-9fdd-62721a1df9fa"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 132.5
+                    },
+                    "uuid": "c1a4bd6e-8bac-44cc-9c14-503a48086884"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.7251 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 130.2
+                    },
+                    "uuid": "03b7e7ae-7772-4f5e-910b-137cd4e84f71"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.3943 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 77.5,
+                        "y": 132.5
+                    },
+                    "uuid": "8d9af0d9-8b34-4dc7-94a0-ca16292442a5"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0277 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 137.5
+                    },
+                    "uuid": "137e8176-90ae-4faa-bb9d-e1e7547ebc14"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 140.0
+                    },
+                    "uuid": "5aeb60ce-1300-48d0-a76d-5fe1e82f60c2"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0277 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 137.5
+                    },
+                    "uuid": "5b0fcdd5-11d1-44c8-a87c-7789450d3ad4"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.4647 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 67.5,
+                        "y": 142.5
+                    },
+                    "uuid": "7789ebab-9d69-48b3-90bf-bf31e6365eca"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 140.0
+                    },
+                    "uuid": "9c8e0d5f-1699-4202-b408-c342c8ebfd26"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 140.0
+                    },
+                    "uuid": "a52a9199-846a-4dea-9e4b-47846f7be4a1"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.4350 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 142.5
+                    },
+                    "uuid": "a98e019a-ad53-459f-867a-906f7f4f8bbf"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.4350 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 142.5
+                    },
+                    "uuid": "ada72b4e-098f-4720-afaf-d9e6ff768265"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 72.5,
+                        "y": 127.5
+                    },
+                    "uuid": "28c8f21d-cdce-44dc-8733-6bcf44e0f484"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 72.5,
+                        "y": 125.0
+                    },
+                    "uuid": "8deabbb2-57ea-4215-b910-8c4bd1762480"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0687 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 74.9,
+                        "y": 130.2
+                    },
+                    "uuid": "91cd1375-fca2-4fa6-a6ee-b61c1245a3ea"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 127.5
+                    },
+                    "uuid": "93b932cb-f789-4458-b3e8-c454398534e0"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 125.0
+                    },
+                    "uuid": "9f334323-7459-497a-8e6d-796041870f79"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 127.5
+                    },
+                    "uuid": "bf1b825d-e4f0-4646-ab6d-1d4bf0edf848"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 130.0
+                    },
+                    "uuid": "c3ebed6d-5a57-42fd-b24c-f89a4a226ce7"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 140.0
+                    },
+                    "uuid": "7bbebaf0-e5c7-4769-81e8-9290c1d56eb8"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 137.5
+                    },
+                    "uuid": "91cca2d5-8e4a-4e58-87f3-dc9b7d4fe48f"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0796 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 75.0,
+                        "y": 132.5
+                    },
+                    "uuid": "b4b0c50d-15fa-4331-8d91-91a71769358d"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.7066 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 57.5,
+                        "y": 142.5
+                    },
+                    "uuid": "74572815-b9f0-4d3d-847a-2556bb4f98c1"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 132.5
+                    },
+                    "uuid": "17a6ac65-6905-453c-830c-2b3aa245ef14"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.5847 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 122.5
+                    },
+                    "uuid": "6195fb08-afd7-403c-ac0d-15191edb3bb3"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.2833 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 130.0
+                    },
+                    "uuid": "732a2127-f537-4f00-bc56-03e5c91dc3c7"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 132.5
+                    },
+                    "uuid": "80f8d458-fd07-4f0f-ab1e-551b59dbabc0"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 65.0,
+                        "y": 127.5
+                    },
+                    "uuid": "94ab0a90-90d5-4693-8e86-a338ef6b243d"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0315 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 127.5
+                    },
+                    "uuid": "04ccdab2-9337-4fe1-8e86-24af3e0bb21f"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 58.3,
+                        "y": 125.1
+                    },
+                    "uuid": "251e38e1-0868-4ea0-9dd6-ba283830a779"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.4350 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 67.5,
+                        "y": 122.5
+                    },
+                    "uuid": "69ae05cf-c7ae-44e2-b857-5ede2a932bbc"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "クリアランス違反 (バーコードの視覚的分離のデフォルト値 クリアランス 1.0000 mm; 現状 0.0000 mm)",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "ビア [GND] (F.Cu - B.Cu 上)",
+                    "pos": {
+                        "x": 67.5,
+                        "y": 125.0
+                    },
+                    "uuid": "8bd6afb3-4619-481e-b833-2876d958ba56"
+                },
+                {
+                    "description": "バーコード https://github.com/Altairu/Altair-Nexus-Driver-Module、F.Silkscreen レイヤー上",
+                    "pos": {
+                        "x": 67.540732,
+                        "y": 132.5
+                    },
+                    "uuid": "eb671e21-0974-468f-96c6-14d9c86ede1d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "セグメント (Edge.Cuts 上)",
+                    "pos": {
+                        "x": 24.0,
+                        "y": 20.0
+                    },
+                    "uuid": "cadc72c0-01b8-4aa2-a934-7b065809bce2"
+                },
+                {
+                    "description": "セグメント of U2 、F.Silkscreen 上",
+                    "pos": {
+                        "x": 123.27,
+                        "y": 16.32
+                    },
+                    "uuid": "33eef903-0d7f-443e-ad85-11db21f292a0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "セグメント (Edge.Cuts 上)",
+                    "pos": {
+                        "x": 24.0,
+                        "y": 20.0
+                    },
+                    "uuid": "cadc72c0-01b8-4aa2-a934-7b065809bce2"
+                },
+                {
+                    "description": "セグメント of U2 、F.Silkscreen 上",
+                    "pos": {
+                        "x": 139.72,
+                        "y": 20.42
+                    },
+                    "uuid": "7ea3f890-4d2b-4726-9fc9-fee0791ebba2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "セグメント (Edge.Cuts 上)",
+                    "pos": {
+                        "x": 24.0,
+                        "y": 20.0
+                    },
+                    "uuid": "cadc72c0-01b8-4aa2-a934-7b065809bce2"
+                },
+                {
+                    "description": "セグメント of U2 、F.Silkscreen 上",
+                    "pos": {
+                        "x": 150.88,
+                        "y": 19.07
+                    },
+                    "uuid": "91020b23-e001-4e83-900c-33e8d869c457"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by board edge",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "セグメント (Edge.Cuts 上)",
+                    "pos": {
+                        "x": 24.0,
+                        "y": 20.0
+                    },
+                    "uuid": "cadc72c0-01b8-4aa2-a934-7b065809bce2"
+                },
+                {
+                    "description": "セグメント of U2 、F.Silkscreen 上",
+                    "pos": {
+                        "x": 159.2,
+                        "y": 20.42
+                    },
+                    "uuid": "ed14af1a-f9af-4dd3-ac20-cb545065f71a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "comment": "",
+            "description": "フットプリント 'TJA1051_board' が、ライブラリ '1_Sken-library' のコピーと一致しません",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "フットプリント U7",
+                    "pos": {
+                        "x": 152.3,
+                        "y": 146.2
+                    },
+                    "uuid": "8af75b96-b756-457e-ae0e-2a1a9c8ecabb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "comment": "",
+            "description": "フットプリント 'TJA1051_board' が、ライブラリ '1_Sken-library' のコピーと一致しません",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "フットプリント U8",
+                    "pos": {
+                        "x": 130.7,
+                        "y": 146.2
+                    },
+                    "uuid": "9a5e880e-76a6-4216-9a88-f8dfbc99d1fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clearance",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "円 of J32 、F.Silkscreen 上",
+                    "pos": {
+                        "x": 99.8075,
+                        "y": 156.68
+                    },
+                    "uuid": "6824df82-db7d-4d61-ac0c-4859319a46d4"
+                },
+                {
+                    "description": "セグメント of J20 、F.Silkscreen 上",
+                    "pos": {
+                        "x": 99.66,
+                        "y": 168.31
+                    },
+                    "uuid": "fbbe86ad-5c93-4571-a2d9-1316dd169798"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clearance",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "セグメント of C4 、F.Silkscreen 上",
+                    "pos": {
+                        "x": 123.65942,
+                        "y": 154.77
+                    },
+                    "uuid": "ca71fd1b-5f38-4764-9065-6e59f1016b5e"
+                },
+                {
+                    "description": "セグメント of U2 、F.Silkscreen 上",
+                    "pos": {
+                        "x": 122.79,
+                        "y": 154.88
+                    },
+                    "uuid": "cfd6f9ee-62af-4793-a7be-6ab929358ec8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by solder mask",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "セグメント of U2 、F.Silkscreen 上",
+                    "pos": {
+                        "x": 107.86,
+                        "y": 153.76
+                    },
+                    "uuid": "7fea6faa-9a0f-4402-8855-5a8e2936c63c"
+                },
+                {
+                    "description": "パッド 1 [+5V] - C4 ( F.Cu 上)",
+                    "pos": {
+                        "x": 123.025,
+                        "y": 154.26
+                    },
+                    "uuid": "7c3e6cad-a903-432b-bc66-e8cc81f3aaf4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "comment": "",
+            "description": "Silkscreen clipped by solder mask",
+            "excluded": true,
+            "items": [
+                {
+                    "description": "セグメント of U2 、F.Silkscreen 上",
+                    "pos": {
+                        "x": 122.79,
+                        "y": 153.76
+                    },
+                    "uuid": "ec69a0d4-ac21-4167-ab0b-a142143b6b8f"
+                },
+                {
+                    "description": "パッド 1 [+5V] - C4 ( F.Cu 上)",
+                    "pos": {
+                        "x": 123.025,
+                        "y": 154.26
+                    },
+                    "uuid": "7c3e6cad-a903-432b-bc66-e8cc81f3aaf4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

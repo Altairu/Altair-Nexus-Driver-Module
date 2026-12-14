@@ -356,6 +356,22 @@
         [
           "silk_edge_clearance|159200000|20000000|cadc72c0-01b8-4aa2-a934-7b065809bce2|ed14af1a-f9af-4dd3-ac20-cb545065f71a",
           ""
+        ],
+        [
+          "silk_over_copper|122790000|153760000|7fea6faa-9a0f-4402-8855-5a8e2936c63c|7c3e6cad-a903-432b-bc66-e8cc81f3aaf4",
+          ""
+        ],
+        [
+          "silk_over_copper|122800000|154010000|ec69a0d4-ac21-4167-ab0b-a142143b6b8f|7c3e6cad-a903-432b-bc66-e8cc81f3aaf4",
+          ""
+        ],
+        [
+          "silk_overlap|123659420|154770000|ca71fd1b-5f38-4764-9065-6e59f1016b5e|cfd6f9ee-62af-4793-a7be-6ab929358ec8",
+          ""
+        ],
+        [
+          "silk_overlap|99660000|156680000|6824df82-db7d-4d61-ac0c-4859319a46d4|fbbe86ad-5c93-4571-a2d9-1316dd169798",
+          ""
         ]
       ],
       "meta": {
@@ -754,7 +770,15 @@
         ""
       ],
       [
+        "missing_bidi_pin|1879600|431800|7487f419-390f-45cb-af52-0f70fee1a38d|00000000-0000-0000-0000-000000000000|/96fcad05-d907-4d1f-a1d0-56072bebba26|/96fcad05-d907-4d1f-a1d0-56072bebba26|",
+        ""
+      ],
+      [
         "missing_bidi_pin|571500|787400|c48d09dd-2add-4a4c-8969-1c692c26ecb4|00000000-0000-0000-0000-000000000000|/96fcad05-d907-4d1f-a1d0-56072bebba26|/96fcad05-d907-4d1f-a1d0-56072bebba26|",
+        ""
+      ],
+      [
+        "missing_input_pin|1879600|431800|7487f419-390f-45cb-af52-0f70fee1a38d|00000000-0000-0000-0000-000000000000|/96fcad05-d907-4d1f-a1d0-56072bebba26|/96fcad05-d907-4d1f-a1d0-56072bebba26|",
         ""
       ],
       [
@@ -766,7 +790,15 @@
         ""
       ],
       [
+        "missing_power_pin|1879600|431800|7487f419-390f-45cb-af52-0f70fee1a38d|00000000-0000-0000-0000-000000000000|/96fcad05-d907-4d1f-a1d0-56072bebba26|/96fcad05-d907-4d1f-a1d0-56072bebba26|",
+        ""
+      ],
+      [
         "missing_power_pin|571500|787400|c48d09dd-2add-4a4c-8969-1c692c26ecb4|00000000-0000-0000-0000-000000000000|/96fcad05-d907-4d1f-a1d0-56072bebba26|/96fcad05-d907-4d1f-a1d0-56072bebba26|",
+        ""
+      ],
+      [
+        "missing_unit|1879600|431800|7487f419-390f-45cb-af52-0f70fee1a38d|00000000-0000-0000-0000-000000000000|/96fcad05-d907-4d1f-a1d0-56072bebba26|/96fcad05-d907-4d1f-a1d0-56072bebba26|",
         ""
       ],
       [
@@ -775,6 +807,10 @@
       ],
       [
         "multiple_net_names|1498600|1295400|03823c22-a570-428c-b1f3-da938789c5a3|4a022320-db6c-4fe7-9c94-b21d79d4f275|/96fcad05-d907-4d1f-a1d0-56072bebba26|/96fcad05-d907-4d1f-a1d0-56072bebba26|/96fcad05-d907-4d1f-a1d0-56072bebba26",
+        ""
+      ],
+      [
+        "multiple_net_names|749300|1295400|7d8e334a-d767-4f89-b879-503dbc0a2a83|64653666-e78c-4019-b845-aff8f530f77b|/96fcad05-d907-4d1f-a1d0-56072bebba26|/96fcad05-d907-4d1f-a1d0-56072bebba26|/96fcad05-d907-4d1f-a1d0-56072bebba26",
         ""
       ],
       [
@@ -1194,7 +1230,7 @@
         "uuid": "96fcad05-d907-4d1f-a1d0-56072bebba26"
       }
     ],
-    "used_designators": "D1-16,#PWR1-119,IC1-3,R1-56,J1-52,SW1-2,C1-7,M1-6,Q1-10,U1-8",
+    "used_designators": "#PWR1-122,D1-16,J1-52,R1-56,IC1-3,SW1-2,C1-7,M1-6,Q1-10,U1-8",
     "variants": []
   },
   "sheets": [
