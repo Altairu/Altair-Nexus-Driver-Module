@@ -17915,10 +17915,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C2480"
-		  (at 368.3 133.0324 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "SS14"
 			(at 368.3 135.5724 90)
 			(show_name no)
@@ -17954,6 +17950,17 @@
 		)
 		(property "Description" "40V 1A Schottky Diode, SMA"
 			(at 365.76 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2480"
+			(at 368.3 133.0324 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18061,7 +18068,7 @@
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -18076,10 +18083,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "LCSC" "C60900"
-		  (at 322.58 85.09 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "TLP291-4"
 			(at 322.58 87.63 0)
@@ -18118,6 +18121,17 @@
 		)
 		(property "Description" "Quad DC Optocoupler, Vce 80V, CTR 50-100%, SOP16"
 			(at 322.58 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 322.58 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18282,10 +18296,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C22978"
-		  (at 247.904 99.06 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "3.3k"
 			(at 250.19 99.06 90)
 			(show_name no)
@@ -18320,6 +18330,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 250.19 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22978"
+			(at 247.904 99.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18366,10 +18387,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 344.17 76.2 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 341.63 76.2 90)
 			(show_name no)
@@ -18405,6 +18422,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 341.63 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 344.17 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18450,10 +18478,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C25900"
-		  (at 118.11 218.694 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "4.7k"
 			(at 118.11 220.98 90)
 			(show_name no)
@@ -18488,6 +18512,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 118.11 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25900"
+			(at 118.11 218.694 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18611,7 +18646,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -18626,10 +18661,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "LCSC" "C60900"
-		  (at 322.58 203.2 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "TLP291-4"
 			(at 322.58 205.74 0)
@@ -18668,6 +18699,17 @@
 		)
 		(property "Description" "Quad DC Optocoupler, Vce 80V, CTR 50-100%, SOP16"
 			(at 322.58 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 322.58 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19093,10 +19135,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C2290"
-		  (at 273.05 38.862 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "LED"
 			(at 273.05 40.64 0)
 			(show_name no)
@@ -19131,6 +19169,17 @@
 		)
 		(property "Description" "Light emitting diode"
 			(at 273.05 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2290"
+			(at 273.05 38.862 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19188,6 +19237,10 @@
 				)
 				(justify left)
 			)
+		)
+		(property "LCSC" "C20917"
+		  (at 368.3 165.0999 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "AO3400A"
 			(at 368.3 167.6399 0)
@@ -19758,10 +19811,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C23162"
-		  (at 265.43 57.404 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "4.7k"
 			(at 265.43 59.69 90)
 			(show_name no)
@@ -19796,6 +19845,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 265.43 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 265.43 57.404 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19842,10 +19902,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 344.17 123.19 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 341.63 123.19 90)
 			(show_name no)
@@ -19881,6 +19937,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 341.63 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 344.17 123.19 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20247,10 +20314,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C14663"
-		  (at 181.61 140.9699 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "0.1u"
 			(at 181.61 143.5099 0)
 			(show_name no)
@@ -20286,6 +20349,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 177.8 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 181.61 140.9699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20569,6 +20643,10 @@
 				)
 				(justify left)
 			)
+		)
+		(property "LCSC" "C20917"
+		  (at 368.3 187.9599 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "AO3400A"
 			(at 368.3 190.4999 0)
@@ -20893,10 +20971,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C23179"
-		  (at 309.88 207.01 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "470"
 			(at 309.88 209.55 90)
 			(show_name no)
@@ -20932,6 +21006,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 311.15 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
+			(at 309.88 207.01 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20979,10 +21064,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C2480"
-		  (at 368.3 17.4624 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "SS14"
 			(at 368.3 20.0024 90)
 			(show_name no)
@@ -21027,6 +21108,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2480"
+			(at 368.3 17.4624 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3216aa8d-8d12-43c3-9d0b-a07ce37376af")
 		)
@@ -21048,7 +21140,7 @@
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -21063,10 +21155,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "LCSC" "C60900"
-		  (at 322.58 177.8 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "TLP291-4"
 			(at 322.58 180.34 0)
@@ -21105,6 +21193,17 @@
 		)
 		(property "Description" "Quad DC Optocoupler, Vce 80V, CTR 50-100%, SOP16"
 			(at 322.58 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 322.58 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21532,10 +21631,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C2480"
-		  (at 368.3 40.3224 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "SS14"
 			(at 368.3 42.8624 90)
 			(show_name no)
@@ -21571,6 +21666,17 @@
 		)
 		(property "Description" "40V 1A Schottky Diode, SMA"
 			(at 365.76 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2480"
+			(at 368.3 40.3224 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21699,6 +21805,10 @@
 				)
 				(justify left)
 			)
+		)
+		(property "LCSC" "C20917"
+		  (at 368.3 236.2199 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "AO3400A"
 			(at 368.3 238.7599 0)
@@ -22204,10 +22314,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C23179"
-		  (at 309.88 135.89 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "470"
 			(at 309.88 138.43 90)
 			(show_name no)
@@ -22243,6 +22349,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 311.15 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
+			(at 309.88 135.89 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22525,10 +22642,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C23179"
-		  (at 309.88 158.75 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "470"
 			(at 309.88 161.29 90)
 			(show_name no)
@@ -22573,6 +22686,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23179"
+			(at 309.88 158.75 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9c1c9ac0-dd43-4762-88cc-ef0b25999d49")
 		)
@@ -22594,7 +22718,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -22609,10 +22733,6 @@
 				)
 				(justify left)
 			)
-		)
-		(property "LCSC" "C14663"
-		  (at 240.03 224.79 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "0.1u"
 			(at 240.03 227.33 0)
@@ -22649,6 +22769,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 237.49 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 240.03 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22910,7 +23041,7 @@
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -22925,10 +23056,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "LCSC" "C60900"
-		  (at 322.58 62.23 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "TLP291-4"
 			(at 322.58 64.77 0)
@@ -22967,6 +23094,17 @@
 		)
 		(property "Description" "Quad DC Optocoupler, Vce 80V, CTR 50-100%, SOP16"
 			(at 322.58 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 322.58 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23193,7 +23331,7 @@
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -23208,10 +23346,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "LCSC" "C60900"
-		  (at 322.58 39.37 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "TLP291-4"
 			(at 322.58 41.91 0)
@@ -23250,6 +23384,17 @@
 		)
 		(property "Description" "Quad DC Optocoupler, Vce 80V, CTR 50-100%, SOP16"
 			(at 322.58 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 322.58 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23338,10 +23483,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 332.486 164.338 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 331.978 166.624 90)
 			(show_name no)
@@ -23377,6 +23518,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 334.01 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 332.486 164.338 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23423,10 +23575,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C23162"
-		  (at 226.822 24.13 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "4.7k"
 			(at 226.568 26.67 90)
 			(show_name no)
@@ -23462,6 +23610,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 228.6 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 226.822 24.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23508,10 +23667,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C23179"
-		  (at 309.88 181.61 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "470"
 			(at 309.88 184.15 90)
 			(show_name no)
@@ -23547,6 +23702,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 311.15 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
+			(at 309.88 181.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24026,10 +24192,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C23179"
-		  (at 309.88 20.32 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "470"
 			(at 309.88 22.86 90)
 			(show_name no)
@@ -24065,6 +24227,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 311.15 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
+			(at 309.88 20.32 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24111,10 +24284,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C22787"
-		  (at 232.41 154.94 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "120"
 			(at 231.14 157.48 90)
 			(show_name no)
@@ -24150,6 +24319,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 231.14 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22787"
+			(at 232.41 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24284,10 +24464,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C23179"
-		  (at 309.88 43.18 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "470"
 			(at 309.88 45.72 90)
 			(show_name no)
@@ -24323,6 +24499,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 311.15 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
+			(at 309.88 43.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24539,10 +24726,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 344.17 53.34 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 341.63 53.34 90)
 			(show_name no)
@@ -24578,6 +24761,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 341.63 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 344.17 53.34 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24701,10 +24895,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 263.652 31.75 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10k"
 			(at 263.398 34.29 90)
 			(show_name no)
@@ -24740,6 +24930,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 265.43 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 263.652 31.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24941,7 +25142,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -24956,10 +25157,6 @@
 				)
 				(justify left)
 			)
-		)
-		(property "LCSC" "C14663"
-		  (at 240.03 243.84 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "0.1u"
 			(at 240.03 246.38 0)
@@ -24996,6 +25193,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 237.49 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 240.03 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25208,10 +25416,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C2480"
-		  (at 368.3 178.7524 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "SS14"
 			(at 368.3 181.2924 90)
 			(show_name no)
@@ -25247,6 +25451,17 @@
 		)
 		(property "Description" "40V 1A Schottky Diode, SMA"
 			(at 365.76 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2480"
+			(at 368.3 178.7524 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25769,10 +25984,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C22978"
-		  (at 252.984 104.14 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "3.3k"
 			(at 255.27 104.14 90)
 			(show_name no)
@@ -25807,6 +26018,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 255.27 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22978"
+			(at 252.984 104.14 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26095,10 +26317,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C25900"
-		  (at 118.11 256.794 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "4.7k"
 			(at 118.11 259.08 90)
 			(show_name no)
@@ -26133,6 +26351,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 118.11 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25900"
+			(at 118.11 256.794 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26261,6 +26490,10 @@
 				)
 				(justify left)
 			)
+		)
+		(property "LCSC" "C20917"
+		  (at 368.3 119.3799 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "AO3400A"
 			(at 368.3 121.9199 0)
@@ -26584,7 +26817,7 @@
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -26599,10 +26832,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "LCSC" "C60900"
-		  (at 322.58 154.94 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "TLP291-4"
 			(at 322.58 157.48 0)
@@ -26641,6 +26870,17 @@
 		)
 		(property "Description" "Quad DC Optocoupler, Vce 80V, CTR 50-100%, SOP16"
 			(at 322.58 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 322.58 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26729,10 +26969,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C23162"
-		  (at 226.822 40.64 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "4.7k"
 			(at 226.568 43.18 90)
 			(show_name no)
@@ -26768,6 +27004,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 228.6 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 226.822 40.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26891,10 +27138,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 332.486 25.908 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 331.978 28.194 90)
 			(show_name no)
@@ -26930,6 +27173,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 334.01 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 332.486 25.908 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27218,10 +27472,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 344.17 146.05 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 341.63 146.05 90)
 			(show_name no)
@@ -27257,6 +27507,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 341.63 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 344.17 146.05 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27616,6 +27877,10 @@
 				)
 				(justify left)
 			)
+		)
+		(property "LCSC" "C20917"
+		  (at 368.3 26.6699 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "AO3400A"
 			(at 368.3 29.2099 0)
@@ -28983,10 +29248,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C22787"
-		  (at 232.41 195.58 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "120"
 			(at 231.14 198.12 90)
 			(show_name no)
@@ -29022,6 +29283,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 231.14 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22787"
+			(at 232.41 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29145,10 +29417,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C23162"
-		  (at 263.652 40.64 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "4.7k"
 			(at 263.398 43.18 90)
 			(show_name no)
@@ -29184,6 +29452,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 265.43 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 263.652 40.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29229,10 +29508,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C25900"
-		  (at 118.11 269.494 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "4.7k"
 			(at 118.11 271.78 90)
 			(show_name no)
@@ -29267,6 +29542,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 118.11 271.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25900"
+			(at 118.11 269.494 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30416,10 +30702,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C2480"
-		  (at 368.3 227.0124 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "SS14"
 			(at 368.3 229.5524 90)
 			(show_name no)
@@ -30455,6 +30737,17 @@
 		)
 		(property "Description" "40V 1A Schottky Diode, SMA"
 			(at 365.76 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2480"
+			(at 368.3 227.0124 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31466,10 +31759,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C14663"
-		  (at 184.15 179.0699 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "0.1u"
 			(at 184.15 181.6099 0)
 			(show_name no)
@@ -31505,6 +31794,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 180.34 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 184.15 179.0699 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31872,10 +32172,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 332.486 235.458 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 331.978 237.744 90)
 			(show_name no)
@@ -31911,6 +32207,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 334.01 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 332.486 235.458 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32595,6 +32902,10 @@
 				(justify left)
 			)
 		)
+		(property "LCSC" "C20917"
+		  (at 368.3 142.2399 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Value" "AO3400A"
 			(at 368.3 144.7799 0)
 			(show_name no)
@@ -32681,10 +32992,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C22978"
-		  (at 246.634 81.28 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "3.3k"
 			(at 248.92 81.28 90)
 			(show_name no)
@@ -32719,6 +33026,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 248.92 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22978"
+			(at 246.634 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32842,10 +33160,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 344.17 240.03 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 341.63 240.03 90)
 			(show_name no)
@@ -32881,6 +33195,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 341.63 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 344.17 240.03 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32927,6 +33252,10 @@
 				)
 				(justify left)
 			)
+		)
+		(property "LCSC" "C20917"
+		  (at 368.3 95.2499 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "AO3400A"
 			(at 368.3 97.7899 0)
@@ -33573,10 +33902,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 332.486 212.598 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 331.978 214.884 90)
 			(show_name no)
@@ -33612,6 +33937,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 334.01 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 332.486 212.598 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33735,10 +34071,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 332.486 71.628 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 331.978 73.914 90)
 			(show_name no)
@@ -33774,6 +34106,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 334.01 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 332.486 71.628 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33911,10 +34254,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C23162"
-		  (at 226.822 31.75 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "4.7k"
 			(at 226.568 34.29 90)
 			(show_name no)
@@ -33950,6 +34289,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 228.6 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 226.822 31.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34149,10 +34499,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C2290"
-		  (at 273.05 29.972 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "LED"
 			(at 273.05 31.75 0)
 			(show_name no)
@@ -34187,6 +34533,17 @@
 		)
 		(property "Description" "Light emitting diode"
 			(at 273.05 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2290"
+			(at 273.05 29.972 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34324,10 +34681,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C2480"
-		  (at 368.3 86.0424 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "SS14"
 			(at 368.3 88.5824 90)
 			(show_name no)
@@ -34363,6 +34716,17 @@
 		)
 		(property "Description" "40V 1A Schottky Diode, SMA"
 			(at 365.76 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2480"
+			(at 368.3 86.0424 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34746,10 +35110,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C25900"
-		  (at 118.11 231.394 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "4.7k"
 			(at 118.11 233.68 90)
 			(show_name no)
@@ -34784,6 +35144,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 118.11 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25900"
+			(at 118.11 231.394 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34983,10 +35354,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C25900"
-		  (at 118.11 225.044 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "4.7k"
 			(at 118.11 227.33 90)
 			(show_name no)
@@ -35021,6 +35388,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 118.11 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25900"
+			(at 118.11 225.044 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35230,10 +35608,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C23162"
-		  (at 232.41 57.404 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "4.7k"
 			(at 232.41 59.69 90)
 			(show_name no)
@@ -35268,6 +35642,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 232.41 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 232.41 57.404 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35314,10 +35699,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C23179"
-		  (at 309.88 113.03 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "470"
 			(at 309.88 115.57 90)
 			(show_name no)
@@ -35353,6 +35734,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 311.15 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
+			(at 309.88 113.03 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35398,10 +35790,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C2286"
-		  (at 236.22 29.972 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "LED"
 			(at 236.22 31.75 0)
 			(show_name no)
@@ -35436,6 +35824,17 @@
 		)
 		(property "Description" "Light emitting diode"
 			(at 236.22 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2286"
+			(at 236.22 29.972 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35785,7 +36184,7 @@
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -35800,10 +36199,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "LCSC" "C60900"
-		  (at 322.58 226.06 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "TLP291-4"
 			(at 322.58 228.6 0)
@@ -35842,6 +36237,17 @@
 		)
 		(property "Description" "Quad DC Optocoupler, Vce 80V, CTR 50-100%, SOP16"
 			(at 322.58 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 322.58 226.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36008,7 +36414,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -36023,10 +36429,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "LCSC" "C60900"
-		  (at 322.58 109.22 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "TLP291-4"
 			(at 322.58 111.76 0)
@@ -36065,6 +36467,17 @@
 		)
 		(property "Description" "Quad DC Optocoupler, Vce 80V, CTR 50-100%, SOP16"
 			(at 322.58 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 322.58 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36291,7 +36704,7 @@
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -36306,10 +36719,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "LCSC" "C60900"
-		  (at 262.89 181.61 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "TLP291-4"
 			(at 262.89 184.15 0)
@@ -36348,6 +36757,17 @@
 		)
 		(property "Description" "Quad DC Optocoupler, Vce 80V, CTR 50-100%, SOP16"
 			(at 262.89 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 262.89 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36620,10 +37040,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 344.17 217.17 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 341.63 217.17 90)
 			(show_name no)
@@ -36659,6 +37075,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 341.63 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 344.17 217.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36942,10 +37369,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C25900"
-		  (at 118.11 244.094 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "4.7k"
 			(at 118.11 246.38 90)
 			(show_name no)
@@ -36989,6 +37412,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25900"
+			(at 118.11 244.094 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d4429f60-490c-4962-b679-c84525f3526b")
 		)
@@ -37010,7 +37444,7 @@
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -37025,10 +37459,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "LCSC" "C60900"
-		  (at 322.58 132.08 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "TLP291-4"
 			(at 322.58 134.62 0)
@@ -37067,6 +37497,17 @@
 		)
 		(property "Description" "Quad DC Optocoupler, Vce 80V, CTR 50-100%, SOP16"
 			(at 322.58 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 322.58 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37156,10 +37597,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C2480"
-		  (at 368.3 204.1524 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "SS14"
 			(at 368.3 206.6924 90)
 			(show_name no)
@@ -37195,6 +37632,17 @@
 		)
 		(property "Description" "40V 1A Schottky Diode, SMA"
 			(at 365.76 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2480"
+			(at 368.3 204.1524 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37241,6 +37689,10 @@
 				)
 				(justify left)
 			)
+		)
+		(property "LCSC" "C20917"
+		  (at 368.3 72.3899 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "AO3400A"
 			(at 368.3 74.9299 0)
@@ -37416,10 +37868,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C2286"
-		  (at 236.22 22.352 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "LED"
 			(at 236.22 24.13 0)
 			(show_name no)
@@ -37463,6 +37911,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2286"
+			(at 236.22 22.352 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 236.22 26.67 0)
 			(hide yes)
@@ -37484,83 +37943,6 @@
 			(project "Altair Nexus Driver Module"
 				(path "/96fcad05-d907-4d1f-a1d0-56072bebba26"
 					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 228.6 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bb86f593-4b76-42bf-bb06-305d2a8e0583")
-		(property "Reference" "#PWR027"
-			(at 228.6 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 232.918 66.294 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 228.6 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 228.6 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "51fb30db-9e0b-4332-b3b1-ad611bb9493a")
-		)
-		(instances
-			(project "Altair Nexus Driver Module"
-				(path "/96fcad05-d907-4d1f-a1d0-56072bebba26"
-					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -37678,10 +38060,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C22978"
-		  (at 252.984 86.36 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "3.3k"
 			(at 255.27 86.36 90)
 			(show_name no)
@@ -37716,6 +38094,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 255.27 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22978"
+			(at 252.984 86.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37762,10 +38151,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C23179"
-		  (at 309.88 66.04 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "470"
 			(at 309.88 68.58 90)
 			(show_name no)
@@ -37801,6 +38186,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 311.15 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
+			(at 309.88 66.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40103,10 +40499,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C23162"
-		  (at 263.652 24.13 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "4.7k"
 			(at 263.398 26.67 90)
 			(show_name no)
@@ -40142,6 +40534,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 265.43 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 263.652 24.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40187,10 +40590,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C25900"
-		  (at 118.11 263.144 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "4.7k"
 			(at 118.11 265.43 90)
 			(show_name no)
@@ -40225,6 +40624,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 118.11 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25900"
+			(at 118.11 263.144 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40271,10 +40681,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 344.17 191.77 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 341.63 191.77 90)
 			(show_name no)
@@ -40310,6 +40716,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 341.63 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 344.17 191.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40432,10 +40849,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C25900"
-		  (at 118.11 237.744 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "4.7k"
 			(at 118.11 240.03 90)
 			(show_name no)
@@ -40470,6 +40883,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 118.11 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25900"
+			(at 118.11 237.744 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40676,10 +41100,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C2290"
-		  (at 273.05 22.352 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "LED"
 			(at 273.05 24.13 0)
 			(show_name no)
@@ -40714,6 +41134,17 @@
 		)
 		(property "Description" "Light emitting diode"
 			(at 273.05 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2290"
+			(at 273.05 22.352 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40860,6 +41291,10 @@
 				(justify left)
 			)
 		)
+		(property "LCSC" "C20917"
+		  (at 368.3 49.5299 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Value" "AO3400A"
 			(at 368.3 52.0699 0)
 			(show_name no)
@@ -40947,6 +41382,10 @@
 				)
 				(justify left)
 			)
+		)
+		(property "LCSC" "C20917"
+		  (at 368.3 213.3599 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "AO3400A"
 			(at 368.3 215.8999 0)
@@ -41036,10 +41475,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C2480"
-		  (at 368.3 63.1824 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "SS14"
 			(at 368.3 65.7224 90)
 			(show_name no)
@@ -41075,6 +41510,17 @@
 		)
 		(property "Description" "40V 1A Schottky Diode, SMA"
 			(at 365.76 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2480"
+			(at 368.3 63.1824 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41122,10 +41568,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C2480"
-		  (at 368.3 155.8924 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "SS14"
 			(at 368.3 158.4324 90)
 			(show_name no)
@@ -41161,6 +41603,17 @@
 		)
 		(property "Description" "40V 1A Schottky Diode, SMA"
 			(at 365.76 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2480"
+			(at 368.3 155.8924 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41207,10 +41660,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 332.486 141.478 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 331.978 143.764 90)
 			(show_name no)
@@ -41246,6 +41695,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 334.01 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 332.486 141.478 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41682,10 +42142,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 332.486 48.768 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 331.978 51.054 90)
 			(show_name no)
@@ -41721,6 +42177,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 334.01 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 332.486 48.768 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41844,10 +42311,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C25900"
-		  (at 118.11 250.444 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "4.7k"
 			(at 118.11 252.73 90)
 			(show_name no)
@@ -41882,6 +42345,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 118.11 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25900"
+			(at 118.11 250.444 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41928,10 +42402,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C23179"
-		  (at 309.88 229.87 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "470"
 			(at 309.88 232.41 90)
 			(show_name no)
@@ -41967,6 +42437,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 311.15 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
+			(at 309.88 229.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42013,10 +42494,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 332.486 94.488 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 331.978 96.774 90)
 			(show_name no)
@@ -42061,6 +42538,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 332.486 94.488 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "946c0256-4c92-4865-a6a5-ce4e39f4f692")
 		)
@@ -42082,7 +42570,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -42097,10 +42585,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "LCSC" "C60900"
-		  (at 322.58 16.51 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "TLP291-4"
 			(at 322.58 19.05 0)
@@ -42139,6 +42623,17 @@
 		)
 		(property "Description" "Quad DC Optocoupler, Vce 80V, CTR 50-100%, SOP16"
 			(at 322.58 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 322.58 16.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42227,10 +42722,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 344.17 168.91 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 341.63 168.91 90)
 			(show_name no)
@@ -42266,6 +42757,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 341.63 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 344.17 168.91 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42723,10 +43225,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C2480"
-		  (at 368.3 110.1724 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "SS14"
 			(at 368.3 112.7124 90)
 			(show_name no)
@@ -42762,6 +43260,17 @@
 		)
 		(property "Description" "40V 1A Schottky Diode, SMA"
 			(at 365.76 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2480"
+			(at 368.3 110.1724 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42890,10 +43399,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C23179"
-		  (at 309.88 88.9 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "470"
 			(at 309.88 91.44 90)
 			(show_name no)
@@ -42929,6 +43434,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 311.15 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
+			(at 309.88 88.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42975,10 +43491,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 332.486 187.198 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 331.978 189.484 90)
 			(show_name no)
@@ -43014,6 +43526,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 334.01 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 332.486 187.198 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43137,10 +43660,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 344.17 99.06 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 341.63 99.06 90)
 			(show_name no)
@@ -43176,6 +43695,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 341.63 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 344.17 99.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43371,7 +43901,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -43386,10 +43916,6 @@
 				)
 				(justify left)
 			)
-		)
-		(property "LCSC" "C14663"
-		  (at 238.76 262.89 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "0.1u"
 			(at 238.76 265.43 0)
@@ -43426,6 +43952,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 236.22 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 238.76 262.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43637,10 +44174,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 332.486 118.618 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 331.978 120.904 90)
 			(show_name no)
@@ -43676,6 +44209,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 334.01 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 332.486 118.618 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44111,10 +44655,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C25900"
-		  (at 118.11 212.344 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "4.7k"
 			(at 118.11 214.63 90)
 			(show_name no)
@@ -44149,6 +44689,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 118.11 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25900"
+			(at 118.11 212.344 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44350,7 +44901,7 @@
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -44365,10 +44916,6 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "LCSC" "C60900"
-		  (at 262.89 198.12 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "TLP291-4"
 			(at 262.89 200.66 0)
@@ -44407,6 +44954,17 @@
 		)
 		(property "Description" "Quad DC Optocoupler, Vce 80V, CTR 50-100%, SOP16"
 			(at 262.89 207.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 262.89 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44494,10 +45052,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C2286"
-		  (at 236.22 38.862 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "LED"
 			(at 236.22 40.64 0)
 			(show_name no)
@@ -44532,6 +45086,17 @@
 		)
 		(property "Description" "Light emitting diode"
 			(at 236.22 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2286"
+			(at 236.22 38.862 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44988,10 +45553,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25804"
-		  (at 344.17 30.48 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "10K"
 			(at 341.63 30.48 90)
 			(show_name no)
@@ -45027,6 +45588,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 341.63 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 344.17 30.48 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
